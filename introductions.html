@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>岩田大武 — 自己紹介</title>
+  <style>
+    :root{
+      --bg:#f5f7fb;
+      --card:#ffffff;
+      --accent:#2563eb;
+      --muted:#6b7280;
+      --glass: rgba(255,255,255,0.6);
+      font-family: "ヒラギノ角ゴ ProN","Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background: linear-gradient(180deg,var(--bg),#eef2ff);
+      color:#0f172a;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:32px;
+      display:flex;
+      justify-content:center;
+      align-items:flex-start;
+      min-height:100vh;
+    }
+    .container{
+      width:100%;
+      max-width:900px;
+      display:grid;
+      grid-template-columns: 280px 1fr;
+      gap:24px;
+    }
+
+    /* card */
+    .card{
+      background:var(--card);
+      border-radius:16px;
+      padding:20px;
+      box-shadow: 0 6px 20px rgba(16,24,40,0.08);
+    }
+
+    /* profile column */
+    .profile {
+      text-align:center;
+      display:flex;
+      flex-direction:column;
+      gap:16px;
+      align-items:center;
+      justify-content:flex-start;
+    }
+    .avatar{
+      width:140px;
+      height:140px;
+      border-radius:50%;
+      background:linear-gradient(135deg, #e0e7ff, #fef3c7);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:700;
+      font-size:36px;
+      color:#334155;
+      box-shadow: 0 8px 18px rgba(16,24,40,0.08);
+    }
+    h1{
+      margin:0;
+      font-size:20px;
+    }
+    .subtitle{ color:var(--muted); font-size:14px; margin-top:4px; }
+
+    .socials{
+      display:flex;
+      gap:8px;
+      flex-wrap:wrap;
+      justify-content:center;
+    }
+    .pill{
+      background:var(--glass);
+      padding:8px 12px;
+      border-radius:999px;
+      font-size:13px;
+      color:#0f172a;
+      text-decoration:none;
+      box-shadow: 0 2px 6px rgba(2,6,23,0.04);
+    }
+
+    /* main column */
+    .main{
+      display:flex;
+      flex-direction:column;
+      gap:16px;
+    }
+    .section-title{ font-weight:700; font-size:15px; margin:0 0 8px 0; }
+    .bio{ color:var(--muted); line-height:1.65; font-size:15px; }
+
+    .skills{
+      display:flex;
+      gap:8px;
+      flex-wrap:wrap;
+    }
+    .skill{
+      background:#f1f5f9;
+      padding:8px 10px;
+      border-radius:8px;
+      font-size:13px;
+      color:#0f172a;
+    }
+
+    .contact-list{
+      display:grid;
+      gap:8px;
+      grid-template-columns: 1fr 1fr;
+    }
+    .contact-item{
+      background:#fbfbff;
+      border-radius:8px;
+      padding:10px;
+      font-size:14px;
+      color:#0f172a;
+    }
+
+    footer{
+      margin-top:8px;
+      text-align:center;
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    @media (max-width:800px){
+      .container{ grid-template-columns: 1fr; padding:0 12px; }
+      .avatar{ width:120px; height:120px; font-size:32px; }
+      .contact-list{ grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container" role="main" aria-labelledby="profile-title">
+    <!-- 左カラム：プロフィールカード -->
+    <section class="card profile" aria-label="プロフィール">
+      <!-- サイト宣伝（控えめ） -->
+      <div style="font-size:12px;color:var(--muted);width:100%;text-align:left;">More templates: <a href="https://gptonline.ai/" style="color:var(--accent);text-decoration:none">gptonline.ai</a></div>
+
+      <div class="avatar" aria-hidden="true">岩田</div>
+      <div>
+        <h1 id="profile-title">岩田大武（いわた ひろむ）</h1>
+        <div class="subtitle">フロントエンドエンジニア / デザイン好き / 趣味で写真</div>
+      </div>
+
+      <div class="socials" aria-hidden="false">
+        <a class="pill" href="#" title="ポートフォリオ（例）">ポートフォリオ</a>
+        <a class="pill" href="#" title="GitHub（例）">GitHub</a>
+        <a class="pill" href="#" title="Twitter（例）">Twitter</a>
+      </div>
+
+      <div style="width:100%;margin-top:6px;font-size:13px;color:var(--muted);">場所：東京 ▸ 勤務形態：リモート可</div>
+    </section>
+
+    <!-- 右カラム：詳細 -->
+    <section class="card main" aria-label="自己紹介詳細">
+      <div>
+        <div class="section-title">自己紹介</div>
+        <p class="bio">
+          こんにちは、岩田大武です。主にウェブフロントエンド開発をしており、UI/UXデザインとパフォーマンス最適化に特に興味があります。日々の学習ではモダンなJavaScriptフレームワークやアクセシビリティ、写真撮影を楽しんでいます。
+        </p>
+      </div>
+
+      <div>
+        <div class="section-title">スキル</div>
+        <div class="skills" role="list">
+          <span class="skill">HTML / CSS</span>
+          <span class="skill">JavaScript (ES6+)</span>
+          <span class="skill">React / Vue</span>
+          <span class="skill">TypeScript</span>
+          <span class="skill">レスポンシブデザイン</span>
+          <span class="skill">アクセシビリティ</span>
+        </div>
+      </div>
+
+      <div>
+        <div class="section-title">最近の取り組み</div>
+        <ul style="margin:8px 0 0 18px;color:var(--muted);">
+          <li>パフォーマンス改善でLCPを短縮</li>
+          <li>コンポーネント単位でのデザインシステム構築</li>
+          <li>写真を活かしたサイトデザインの制作</li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="section-title">連絡先</div>
+        <div class="contact-list">
+          <div class="contact-item"><strong>メール</strong><br> iwata.example@email.com</div>
+          <div class="contact-item"><strong>電話</strong><br> 090-1234-5678</div>
+          <div class="contact-item"><strong>所在地</strong><br> 東京都</div>
+          <div class="contact-item"><strong>対応可能</strong><br> フリーランス / 副業 / 常勤相談可</div>
+        </div>
+      </div>
+
+      <footer>
+        簡易プロフィールテンプレート — 変更・配布自由
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
